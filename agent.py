@@ -16,7 +16,7 @@ client = OpenAI(
     max_retries=0,
 )
 
-MODEL: str = "gemini-3.6-flash"
+MODEL: str = "gemini-3.5-flash-lite"
 WORKSPACE = Path("./workspace").resolve()
 WORKSPACE.mkdir(exist_ok=True)
 
@@ -31,7 +31,7 @@ def get_path(path):
 
 
 def read_file(path):
-    return get_path(path)
+    return get_path(path).read_text()
 
 
 def write_file(path, content):
