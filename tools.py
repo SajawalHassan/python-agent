@@ -8,12 +8,10 @@ tools: Iterable[Any] = [
             "description": "Read a file.",
             "parameters": {
                 "type": "object",
-                "properties": {
-                    "path": {"type": "string"}
-                },
-                "required": ["path"]
-            }
-        }
+                "properties": {"path": {"type": "string"}},
+                "required": ["path"],
+            },
+        },
     },
     {
         "type": "function",
@@ -24,11 +22,11 @@ tools: Iterable[Any] = [
                 "type": "object",
                 "properties": {
                     "path": {"type": "string"},
-                    "content": {"type": "string"}
+                    "content": {"type": "string"},
                 },
-                "required": ["path", "content"]
-            }
-        }
+                "required": ["path", "content"],
+            },
+        },
     },
     {
         "type": "function",
@@ -37,11 +35,9 @@ tools: Iterable[Any] = [
             "description": "Execute an allowed shell command.",
             "parameters": {
                 "type": "object",
-                "properties": {
-                    "command": {"type": "string"}
-                },
-                "required": ["command"]
-            }
-        }
-    }
+                "properties": {"command": {"type": "string"}},
+                "required": ["command"],
+            },
+        },
+    },
 ]
